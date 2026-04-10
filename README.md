@@ -20,7 +20,7 @@ selection
 
 1. Clone repo
     ```vim
-    git clone "https://github.com/dj-techs/Matrix-Rain-An-Image.git"
+    git clone "https://github.com/dj-techs/matrix-rain.git"
     ```
 
 2. Make sure to have requirements installed
@@ -30,7 +30,7 @@ selection
 
 3. Edit config
     ```vim
-    cd Matrix-Rain-An-Image
+    cd matrix-rain
     vim src/config.py
     ```
 
