@@ -20,7 +20,7 @@ selection
 
 1. Clone repo
     ```vim
-    git clone "https://github.com/CodeAccelerando/Matrix-Rain-An-Image.git"
+    git clone "https://github.com/dj-techs/Matrix-Rain-An-Image.git"
     ```
 
 2. Make sure to have requirements installed
